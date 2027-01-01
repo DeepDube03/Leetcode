@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/DeepDube03/Leetcode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/DeepDube03/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/DeepDube03/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Sorting
@@ -90,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/DeepDube03/Leetcode/tree/master/0570-managers-with-at-least-5-direct-reports) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/DeepDube03/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
